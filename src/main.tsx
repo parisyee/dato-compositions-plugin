@@ -8,14 +8,14 @@ connect({
 	renderConfigScreen(ctx) {
 		return render(<ConfigScreen ctx={ctx} />);
 	},
-	renderFieldExtension(fieldExtensionId: string, ctx: RenderFieldExtensionCtx) {
-		switch (fieldExtensionId) {
-			case 'compositionSourceValidator':
-				return render(<CompositionSourceValidator ctx={ctx} />);
-			default:
-				return render(<div>Unknown field extension: {fieldExtensionId}</div>);
-		}
-	},
+	// renderFieldExtension(fieldExtensionId: string, ctx: RenderFieldExtensionCtx) {
+	// 	switch (fieldExtensionId) {
+	// 		case 'compositionSourceValidator':
+	// 			return render(<CompositionSourceValidator ctx={ctx} />);
+	// 		default:
+	// 			return render(<div>Unknown field extension: {fieldExtensionId}</div>);
+	// 	}
+	// },
 	manualFieldExtensions(ctx: ManualFieldExtensionsCtx) {
 		return [
 			{

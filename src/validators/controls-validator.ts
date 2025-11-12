@@ -1,0 +1,1 @@
+// there can only be one speaker control for a composition

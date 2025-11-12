@@ -8,7 +8,14 @@ type PropTypes = {
 };
 
 export default function CompositionSourceValidator({ ctx }: PropTypes) {
-  const [value, setValue] = useState<string>(ctx.formValues['test_source'] ?? '');
+  const initialSource = ctx.formValues['test_source'];
+  const [value, setValue] = useState<string>(
+    typeof initialSource === 'string'
+      ? initialSource
+      : initialSource
+        ? JSON.stringify(initialSource)
+        : ''
+  );
   const [error, setError] = useState<string | null>(null);
 
   const validateJSON = (val: string) => {
